@@ -1,0 +1,47 @@
+A stack follows LIFO, meaning Last In First Out. Common operations are push, pop, peek and isEmpty.
+A queue follows FIFO, meaning First In First Out. Common operations are enqueue, dequeue, front and rear.
+Binary search works only on sorted data and has a time complexity of O(log n).
+Linear search checks elements one by one and has a worst-case time complexity of O(n).
+Bubble sort repeatedly compares adjacent elements and swaps them when they are in the wrong order. Its worst-case time complexity is O(n squared).
+A linked list stores elements as nodes where each node contains data and a reference to the next node.
+Recursion is a programming technique where a function calls itself until it reaches a base condition.
+The four pillars of Object-Oriented Programming are Encapsulation, Abstraction, Inheritance and Polymorphism.
+Encapsulation combines data and methods into a single unit such as a class and controls access to internal data.
+Inheritance allows one class to acquire properties and methods from another class.
+Polymorphism allows the same interface or method name to have different implementations.
+DBMS stands for Database Management System and is software used to store, organize, retrieve and manage data.
+A primary key uniquely identifies every record in a database table and cannot contain duplicate or null values.
+A foreign key creates a relationship between two database tables by referencing the primary key of another table.
+Normalization reduces data redundancy and improves data integrity. Common normal forms include 1NF, 2NF, 3NF and BCNF.
+SQL JOIN combines rows from two or more tables based on a related column. Common joins include INNER JOIN, LEFT JOIN, RIGHT JOIN and FULL JOIN.
+An operating system manages computer hardware and software resources and provides services to applications.
+A process is a program currently being executed, while a thread is the smallest unit of execution within a process.
+Deadlock occurs when processes wait indefinitely for resources held by each other.
+The four necessary conditions for deadlock are mutual exclusion, hold and wait, no preemption and circular wait.
+The OSI model has seven layers: Physical, Data Link, Network, Transport, Session, Presentation and Application.
+TCP is connection-oriented and provides reliable data delivery, while UDP is connectionless and faster but does not guarantee delivery.
+An IP address uniquely identifies a device on a network.
+HTTP typically uses port 80 and HTTPS typically uses port 443.
+Python is a high-level interpreted programming language known for simple syntax and readability.
+A Python list is mutable, while a tuple is immutable.
+A Python dictionary stores data in key-value pairs.
+C++ is a compiled general-purpose programming language that supports procedural and object-oriented programming.
+A pointer in C++ stores the memory address of another variable.
+A constructor is a special class function automatically called when an object is created.
+Machine learning allows computers to learn patterns from data without being explicitly programmed for every task.
+Supervised learning uses labeled training data and includes classification and regression.
+Classification predicts discrete categories, while regression predicts continuous numerical values.
+Overfitting happens when a machine learning model performs well on training data but poorly on unseen data.
+When answering Tell me about yourself, briefly introduce your education, technical skills, important projects, strengths and career goals.
+When asked about strengths, mention genuine strengths and support them with a short example.
+When asked about weaknesses, mention a real but manageable weakness and explain the steps you are taking to improve it.
+The STAR method stands for Situation, Task, Action and Result and is useful for answering behavioral interview questions.
+A strong fresher resume should contain contact information, professional summary, education, technical skills, projects, internships, certifications and achievements.
+Resume project descriptions should explain the problem, technologies used, personal contribution and measurable outcome.
+When explaining a project in an interview, describe the problem statement, objective, technology stack, architecture, your contribution, challenges and results.
+Interviewers commonly ask why you selected specific technologies, what challenges you faced and what improvements you would make in the future.
+Percentage is calculated as part divided by whole multiplied by 100.
+Speed equals distance divided by time.
+Simple interest is calculated using principal multiplied by rate multiplied by time divided by 100.
+A strong placement preparation strategy should include DSA practice, aptitude, core CS subjects, projects, resume preparation, mock interviews and communication skills.
+Before a technical interview, revise DSA, OOP, DBMS, operating systems, computer networks, SQL and projects mentioned in your resume.

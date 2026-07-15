@@ -1,0 +1,37 @@
+PROJECT TITLE: PlaceMate AI – College Placement Assistant Chatbot
+
+PROBLEM STATEMENT:
+Students preparing for placements need separate resources for resumes, aptitude, coding, core computer science subjects, technical interviews and HR interviews. This makes preparation confusing and time-consuming.
+
+SOLUTION:
+PlaceMate AI is a domain-specific chatbot that provides placement-related guidance in one interface. It answers questions using a local Ollama language model and a curated placement knowledge base.
+
+TECHNOLOGIES:
+1. Python – application logic.
+2. Streamlit – responsive chatbot user interface.
+3. Ollama – runs the language model locally without an API key.
+4. Llama 3.2 – generates natural-language responses.
+
+WORKING:
+1. The user enters a placement question in the Streamlit chat box.
+2. The application combines the question with the placement knowledge and recent chat history.
+3. The request is sent to the Ollama model.
+4. The generated answer is displayed in the chat interface.
+5. If Ollama is unavailable, common questions can use built-in quick answers.
+
+KEY FEATURES:
+- Resume and ATS guidance
+- Aptitude roadmap
+- Coding and DSA preparation
+- Core CS revision
+- Technical and HR interview support
+- Project explanation framework
+- Seven-day and thirty-day plans
+- Local privacy and no paid API
+
+FUTURE SCOPE:
+- Upload and analyze a student resume
+- Add company-specific placement data
+- Conduct scored mock interviews
+- Track daily preparation progress
+- Add voice input and multilingual support
